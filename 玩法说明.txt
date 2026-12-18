@@ -1,0 +1,177 @@
+四车一堡 1.0  /  Four Tanks, One Fort 1.0
+
+中文  /  完整解压后双击“四车一堡.exe”（Windows 64 位）。选“本地游戏”同屏出击，或选“局域网合作”与队友联机。
+English  /  Extract all files and run 四车一堡.exe on 64-bit Windows. Choose Local Play or LAN Co-op.
+Click English in the top right of the main menu, or press L or gamepad Y. See “English Quick Start” below.
+
+语言设置
+首次启动时，中文系统默认使用中文，其他系统默认使用英文。在主菜单或暂停页点击右上角“中文 / English”，也可按 L 或手柄 Y 切换。
+语言选择保存在本机。局域网内每台电脑可独立选择语言，中英文玩家可以同场合作。
+
+局域网合作（2～4 台电脑）
+1. 每台电脑运行《四车一堡》1.0，每台一名玩家。旧版《坦克大战》无法加入。房主进入“局域网合作”，选“创建房间”，把车库下方的房主 IP 告诉队友。有多个地址时可点击“切换地址”，选与队友同一网络的 IPv4 地址。
+2. 队友进入“局域网合作”，输入或用 Ctrl+V 粘贴房主 IP，点“加入房间”。退格删一位，Delete 清空。
+3. 房主选关和难度。各自用键盘或手柄选车，队友按回车或 A 准备，再按一次取消。全员准备后房主按回车或 A 出击。更改关卡或难度后需重新准备。
+4. 任一玩家可暂停和继续。重开、改选载具和进入下一关由房主操作。中途断线会暂停并尝试重连，请保留游戏窗口。房主最多保留座位 20 秒，超时后其余玩家可继续。主动离队后本关不可再加入，返回车库后可补人。房主离开会解散房间。
+请在可信的同一局域网内使用。连接失败时检查双方是否在同一网络、路由器是否隔离客户端，以及 Windows 防火墙是否允许房主游戏在专用网络接收 TCP 28761 连接。
+
+本地游戏（同屏 1～4 人）
+按回车或手柄 A 进入“本地游戏”。在车库点左上角关卡，或由 1P 按 T 或手柄 X 选关。进入选车画面后，其他手柄各按一次 A 加入。
+每人用方向键或左摇杆选车，可重复选同款。全员按 A 就绪后自动出击，1P 也可按 Start 直接开始。
+按 B 取消就绪，再按 B 离队或返回。支持 4 个手柄，或一套键盘和最多 3 个手柄。
+键盘用方向键或 WASD 选择，回车确认，Tab 直接出击，Esc 取消。鼠标可选 1P 载具并点击出击。
+手柄断开后自动暂停，重新连接或用未加入的手柄按 A 接替，再按 Start 继续。
+
+选择难度
+选车时 1P 用 Q / E 或手柄 LB / RB 切换普通、困难、地狱和自定义，也可点击难度按钮。
+普通、困难、地狱的预设倍率分别是 1、2、3，四人开局时再翻倍。倍率影响敌军总数、精英数和所有敌军的 HP。三种预设每关都只有 1 名首领。
+更改难度或确认新的自定义数值后，全员需重新就绪。确认后的三项设置保存在本机，每次重启游戏仍默认选择普通难度。
+
+自定义难度
+切换到“自定义”会自动打开设置窗口。点击“自定义”也能打开窗口。已选中该模式时，1P 还可按键盘 R 或手柄 Y 重新打开。
+窗口内用上下方向选择敌军数量、敌军 HP 或首领数量。
+前两项用左右方向每次调整 1 个百分点，按住加速。Q / E 或手柄 LB / RB 每次调整 50 个百分点。
+第三项用左右方向、Q / E 或手柄 LB / RB 每次增减 1 名首领。
+R 或手柄 Y 恢复默认值（数量 100%、HP 100%、首领 1 名）。回车或手柄 A 确认，Esc 或手柄 B 取消。鼠标可拖动滑条、点击加减和操作按钮。
+敌军数量和 HP 均以单人普通难度为 100%，可独立设为 50%～1000% 之间的任意整数。自定义模式下四人开局也不额外翻倍。
+数量百分比分别乘以本关的敌军总数和精英数，两项各自四舍五入。总数包含精英和全部首领。
+HP 百分比作用于普通敌车、精英和首领。首领先加关卡成长，再乘以 HP 百分比。每辆敌车的最终 HP 四舍五入。
+首领数量可选 1～3 名，不受百分比影响。第三波先迎战本关原定首领，击败后下一名才会出现，顺序按“熔炉领主 → 疾驰猎王 → 雷暴巨炮 → 熔炉领主”循环。
+自定义设置不改变敌军攻击力、我方载具或大本营属性。
+
+防守与复活
+每关 3 波，首领在第三波逐个出场。敌军对大本营和玩家的攻击优先级相同，偶尔沿车头方向开火，射击前不再预警。
+大本营核心有 100 HP，按实际伤害扣血，受击后获得 2.6 秒保护。波次间恢复 15 HP，并修补核心附近空置的砖墙。只有核心损毁才会失败。
+每人阵亡后独立倒计时 15 秒，优先在大本营附近复活，获得 2.5 秒护盾。即使全员阵亡，战斗仍会继续。
+连续进入下一关时保留剩余复活时间。重开、重试或新一轮开始时全员立即出击。
+
+敌军图鉴
+在“作战手册”按左右方向键切换页面，可查看敌军图鉴。第 1 至 10 关的基础数量如下，总数已包含精英和首领。
+关卡       1    2    3    4    5    6    7    8    9   10
+敌军总数  60   66   72   78   84   90   96  104  112  120
+其中精英   3    4    5    7    8    9   11   12   13   15
+
+普通中坦、轻坦、重坦的基础 HP 分别是 26、18、84，单发伤害分别是 15、10、23。
+普通中坦、轻坦、重坦的移速分别为每秒 40、60、30 像素。精英移速快 20%，分别为每秒 48、72、36 像素。
+所有精英的基础 HP 是同型普通车的 3 倍。精英中坦、轻坦、重坦的单发伤害是普通车的 2 倍，两种精英炮车按下列规则计算伤害。
+
+精英炮车
+两种精英炮车都要停车驻扎 0.5 秒才能轰炸，开火前没有预警。玩家靠近到 3 格内时，炮车立即收起武器撤离，拉开到 4 格以上才重新寻找射击机会。
+精英火箭车  中坦底盘，基础 HP 78，移速 48 像素/秒。射程 3–12 格，锁定目标附近的落点，一轮 10 组，每组 6 枚，共 60 枚。
+            每轮对每位玩家最多造成 40 点伤害，对大本营最多造成 20 点伤害。
+精英迫击炮  重坦底盘，基础 HP 252，移速 36 像素/秒。射程 2–15 格，爆炸半径与我方榴弹相同，为 60 像素（约 1.88 格）。
+            单发对玩家造成 20 点伤害，对大本营造成 10 点伤害。
+
+首领
+熔炉领主  第 1、4、8 关。横移并用双炮射击，基础 HP 720，移速 50 像素/秒。
+疾驰猎王  第 2、5、7、9 关。在地图内高速追击，双管开火，基础 HP 650，移速 100 像素/秒。
+雷暴巨炮  第 3、6、10 关。游走换位，连发三枚迫击炮弹，基础 HP 820，移速 50 像素/秒。
+首领 HP 在基础值上加（关卡号 − 1）× 40，再乘以本局的 HP 倍率，结果四舍五入。
+
+战场操作
+左摇杆、十字键 / WASD、方向键     四向转身与移动
+按住 A 或 RT / 空格或 J           连续开火
+X / K 或 Shift                   载具技能、切换驻扎
+支援和跳跃选点时可用任一摇杆、方向键或键盘玩家的鼠标。A、X、RT、回车、空格、K 或鼠标左键确认，B 或 Esc 取消。
+Start / P                        暂停。选择“继续游戏”，按 A 或回车恢复
+M / F11                          静音与全屏开关
+
+载具
+铁壁  重型坦克，普通炮单发基础伤害 54。技能恢复 80 HP，冷却 10 秒。满血时不消耗技能。
+极光  普通激光每 0.5 秒一发，立即命中首个目标，不能穿透。技能蓄力 0.35 秒后发射粗激光，贯穿敌群与砖墙，合金墙可阻挡。冷却 3 秒。
+烽火  普通炮，停车选择 7.2 格内的目标，轰炸指示半径 3 格，连续轰炸 10 次，单次爆炸半径 1.8 格。冷却 5 秒。
+疾风  高速机炮每秒约 30 发，单发伤害 5，有轻微散布。技能在车头左右各 15° 内扫射 2 秒，共 280 发，可边走边转向。冷却 7 秒。
+流星  驻扎后左右拨动摇杆或按左右键移动 40° 轰炸扇面。总射界为车头左右各 45°，扇面中心左右各转 25°。
+      点按开火锁定方向，从第 3 格扫至第 12 格，落点随机。每隔 0.1 秒一轮，共 10 轮，每轮 12 发，单发伤害 8。
+      最后一轮发出后装填 3.6 秒。齐射中不能收起，装填时可收起改用普通炮，重新驻扎保留进度。速射期间装填速度翻倍。
+长钉  反坦克炮射程 15 格，驻扎后提高射速。左右拨动摇杆或按左右键，在锁定方向两侧各 60° 内转炮。
+雷鸣  驻扎后用任一摇杆、方向键或鼠标移动准星，在车头左右各 45°、2–15 格内选点。按开火键或点击鼠标左键抛射高爆弹。
+      每发伤害 84，爆炸半径约 1.88 格。开炮后移动准星不影响已发射的炮弹。
+跃迁  双机炮合计每秒约 40 发，单发伤害 6，两侧弹道独立散布。选择 9 格内空地，喷射跨越障碍。腾空约 0.72 秒。冷却 5 秒。
+      落地对半径 2 格内的敌军造成 64 点冲击伤害，不伤队友和地形。
+
+流星、长钉和雷鸣采用简化的驻扎射界显示，跃迁落点以淡色标记。
+驻扎展开和收起各用 0.5 秒，切换中不能移动和开火。驻扎提高防御，车身固定。再次按技能键解除。
+友方机炮射程 10 格，包括双联机炮和弹幕风暴。普通炮射程 12 格，包括流星和雷鸣的自卫炮。
+流星和雷鸣未驻扎时只能使用自卫炮，约 1.45 秒一发，伤害 22。移动时也能发射。
+常规直射沿车头方向，机炮有轻微散布。背面采用侧甲，穿甲不足时伤害减半。
+疾风、跃迁的机炮和弹幕风暴打正面时穿甲值额外降低 4，未穿透时只造成约三分之一伤害。
+机炮命中侧面时，在护甲结算后增加 50% 伤害。命中背面左右各 45° 范围时增加 100%，按最近整数结算。
+队友与核心不受己方伤害或冰冻。地面的队友可以挡住我方机炮、直射炮弹和两种激光。
+抛射的火箭弹和榴弹可越过队友。跃迁腾空和等待复活的队友不挡弹。
+
+补给
+每击毁 15 辆敌车或击毁首领时掉落道具，击破木箱也有补给。以下五种随机道具的掉落概率各为 20%。
+蓝色盾牌让拾取者免伤 5 秒，橙色弹头提高攻速 5 秒，绿色医疗包恢复 50 HP。满血不消耗医疗包。
+冰冻以拾取者为中心，让半径 10 格内的敌军和首领 3 秒内无法移动或开火。再次拾取会刷新范围内目标的冻结时间，已发射的炮弹照常飞行。
+范围轰炸对拾取者周围 5 格内的敌车和首领各造成固定 50 点伤害，不伤友军、大本营或掩体。
+基地两侧每 10 秒尝试刷新一个绿色医疗包，最多同时保留两个基地补给。
+
+本机存档
+语言、最高分、偏好与三项自定义设置保存在以下文件中。
+%APPDATA%\Godot\app_userdata\四车一堡\campaign.cfg
+如果新版存档尚不存在，游戏会尝试读取旧版“坦克大战”目录中的 campaign.cfg，旧版文件保持不变。
+
+
+English Quick Start
+Four Tanks, One Fort 1.0
+
+Defend the fort
+Protect the fort at the bottom of the map through three waves. Bosses arrive in wave three.
+The fort starts with 100 HP and recovers up to 15 HP between waves. If your tank goes down, you
+respawn after 15 seconds with a 2.5-second shield. Even if all players are down, the battle continues
+until the fort falls or you defeat the last enemy.
+
+Language
+On first launch, the game uses Chinese on Chinese-language systems and English on other systems.
+On the main menu or pause screen, click 中文 or English in the top right, press L, or press Y on a
+gamepad. Your choice is saved on this PC. Players can use different languages in the same LAN game.
+
+Local Play  /  1–4 players on one PC
+Select Local Play with Enter or A. In the garage, each additional player presses A on a separate
+gamepad. Use up to four gamepads, or one keyboard and up to three gamepads.
+Pick a vehicle with the arrow keys or left stick. Press Enter or A to ready up. The game starts
+when everyone is ready. Player 1 can also start with Tab or the gamepad Start button.
+
+LAN Co-op  /  2–4 PCs, one player per PC
+1. Connect all PCs to the same trusted local network. Everyone must use Four Tanks, One Fort 1.0.
+2. The host selects LAN Co-op, then Host Game, and shares the IPv4 address shown in the garage.
+3. Guests select LAN Co-op, type or paste the address with Ctrl+V, then choose Join Game.
+4. Guests pick a vehicle and press Enter or A to ready up. The host presses Enter or A to launch.
+   Ready up again if the host changes the stage or difficulty. Only the host can restart or advance.
+If a connection drops, keep the game open. The host holds the seat for up to 20 seconds. If you
+cannot join, check that the host can receive TCP connections on port 28761 on the private network.
+
+Garage settings
+Player 1 or the LAN host selects a stage with T or gamepad X and changes difficulty with Q / E
+or LB / RB. Custom lets you set enemy count and HP separately from 50% to 1000% and choose
+1–3 bosses. Use up or down to select a setting, left or right to adjust it, and Enter or A to apply.
+
+Battle controls                     Keyboard                  Gamepad
+Move and turn in four directions    WASD or arrows            Left stick or D-pad
+Hold to fire                        Space or J                A or RT
+Use skill or toggle deployment      K or Shift                X
+Confirm a target                    Enter or left click       A
+Cancel targeting                    Esc                       B
+Pause                               P                         Start
+Mute / toggle full screen           M / F11
+
+Choose Resume and press Enter or A to continue. Teammates block direct fire but take no damage
+from it. Rockets and howitzer shells can pass over them.
+
+Choosing your first vehicle
+Bulwark can repair up to 80 HP. Aurora fires a Piercing Ray after a short charge. Gale can turn
+while using Bullet Storm. For Beacon’s Air Strike or Jet’s Jet Jump, press the skill button, aim with
+the mouse, arrows or either stick, then confirm. Jet needs a clear landing spot.
+For Meteor, Spike and Thunder, face the target and press K or gamepad X to deploy. Aim Meteor
+or Spike with left and right. Move Thunder’s reticle with the mouse, arrows or either stick.
+Press the skill button again to move. Meteor must finish its salvo before moving.
+
+
+引擎与 AI 辅助开发  /  Engine and AI assistance
+本游戏使用 Godot 引擎开发。OpenAI Codex 辅助编程和测试，标题画面背景由 OpenAI 图像生成工具生成。
+许可与署名信息详见 THIRD_PARTY_NOTICES.txt。
+
+Built with the Godot Engine. OpenAI Codex assisted with programming and testing.
+The title screen background was generated with OpenAI’s image generation tool.
+See THIRD_PARTY_NOTICES.txt for licenses and credits.
